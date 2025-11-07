@@ -1,0 +1,43 @@
+body {
+background-color: black;
+color: orange;
+font-family: Arial, sans-serif;
+text-align: center;
+margin: 0;
+padding: 20px;
+}
+h1 {
+color: #ff7518;
+font-size: 40px;
+}
+.costume {
+background-color: #333;
+margin: 20px auto;
+padding: 15px;
+width: 300px;
+border: 2px solid orange;
+border-radius: 15px;
+}
+.emoji {
+    font-size: 50px;
+}
+.pumpkin {
+    font-size: 80px;
+}
+a {
+color: #ff9900;
+text-decoration: none;
+font-size: 24px;
+}
+a:hover {
+    color: white;
+}
+.button {
+background-color: #ff6600;
+color: black;
+padding: 15px 30px;
+border-radius: 10px;
+display: inline-block;
+margin-top: 30px;
+font-weight: bold;
+}
